@@ -1,0 +1,2 @@
+# idaten
+idaten copy
